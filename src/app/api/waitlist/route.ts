@@ -89,7 +89,7 @@ export async function POST(request: NextRequest) {
 }
 
 // Optional: Handle GET requests to return waitlist info or stats
-export async function GET(request: NextRequest) {
+export async function GET() {
   return NextResponse.json({
     message: 'Faris Academy Waitlist API',
     endpoints: {

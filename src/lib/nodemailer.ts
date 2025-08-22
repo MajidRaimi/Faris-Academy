@@ -1,5 +1,5 @@
-const nodemailer = require('nodemailer');
-
+/* eslint-disable */
+import nodemailer from 'nodemailer';
 // Email configuration
 export const emailConfig = {
   // Gmail SMTP configuration
@@ -99,7 +99,7 @@ export const sendEmail = async (options: {
 
     console.log('✅ Email sent successfully:', info.messageId);
     return { success: true, messageId: info.messageId };
-  } catch (error) {
+  } catch (error: any) {
     console.error('❌ Error sending email:', {
       message: error.message,
       code: error.code,

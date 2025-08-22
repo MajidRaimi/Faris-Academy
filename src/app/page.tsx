@@ -12,7 +12,7 @@ const DESCRIPTION_TEXT = "Join the next generation of AI engineers. Learn Comput
 
 export default function Home() {
   const handleAnimationComplete = useCallback(() => {
-    console.log('All letters have animated!');
+  console.log('All letters have animated!');
   }, []);
 
   return (
@@ -40,7 +40,7 @@ export default function Home() {
             <SplitText
               text={TITLE_TEXT}
               className="text-6xl md:text-8xl font-bold text-white tracking-wider"
-              style={{ fontFamily: 'var(--font-ibm-plex-sans-arabic), sans-serif' }}
+              // style={{ fontFamily: 'var(--font-ibm-plex-sans-arabic), sans-serif' }}
               delay={50}
               duration={0.8}
               ease="power3.out"

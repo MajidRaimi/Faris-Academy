@@ -73,7 +73,7 @@ export const WaitlistEmail = ({
 
             {/* Course Interest */}
             <Section style={courseSection}>
-              <Heading style={h2}>🎯 They're interested in:</Heading>
+              <Heading style={h2}>🎯 They&apos;re interested in:</Heading>
               <ul style={courseList}>
                 <li style={courseItem}>🤖 Computer Vision</li>
                 <li style={courseItem}>🧠 Large Language Models</li>
